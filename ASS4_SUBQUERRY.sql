@@ -76,8 +76,7 @@ ORDER BY EMP_SAL DESC;
 --Q4. TOP + DISTINCT – Salary Bands
 --Return the TOP 5 highest distinct salary values.
 --•	Use TOP and DISTINCT.
---•	Return only the salary value.
---•	Sort highest to lowest.
+
 
 
 SELECT DISTINCT TOP 5 EMP_SAL FROM EMPD ORDER BY EMP_SAL DESC;
