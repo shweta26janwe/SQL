@@ -34,7 +34,7 @@ select max(emp_sal) [10 th min] from empd
 where emp_sal in
 (select top 10 emp_sal from empd order by emp_sal )
 
-select max(emp_sal) [10 th main] from empd
+select max(emp_sal) [10 th min] from empd
 where emp_sal not in
 (select top 10 emp_sal from empd order by emp_sal ) --wrong ans which i except
 
@@ -46,7 +46,7 @@ select max(emp_sal) [10 th min] from empd
 where emp_sal in
 (select top 10 emp_sal from empd order by emp_sal ))
 
---how to find duplicate
+--how to find duplicate dept
 select emp_dept ,count(*) from empd group by emp_Dept having count(*) > 1;
 
 select * from empd;
@@ -76,9 +76,6 @@ ORDER BY EMP_SAL DESC;
 --Q4. TOP + DISTINCT – Salary Bands
 --Return the TOP 5 highest distinct salary values.
 --•	Use TOP and DISTINCT.
-
-
-
 SELECT DISTINCT TOP 5 EMP_SAL FROM EMPD ORDER BY EMP_SAL DESC;
 
 --Q5. Department Benchmark
