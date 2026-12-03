@@ -11,8 +11,6 @@ SELECT * FROM DEPT D LEFT JOIN STUDENT S ON S.DEPT_ID = D.D_ID
 SELECT * FROM DEPT D RIGHT JOIN STUDENT S ON S.DEPT_ID = D.D_ID
 
 
---Q4. FULL OUTER JOIN
---Explain what a FULL OUTER JOIN returns for matched records, left-only records and right-only records.
 --Q5. NULL Values After JOIN
 --Why do NULL values appear after LEFT, RIGHT and FULL OUTER JOIN? How can IS NULL identify unmatched records?
 FULL OUTER Join returns all the matched and unmatched record MEANS ALL THE LEFT AND RIGHT TABLE RECORDS and if their
