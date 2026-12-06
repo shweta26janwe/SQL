@@ -114,5 +114,5 @@ select * from MonthlySales
 
 select *,lag(SalesAmount) ovrer(order by ) from MonthlySales M
 
-select * from MonthlySales
+
 
