@@ -83,11 +83,9 @@ select * ,comparision = PreviousEmpSal - salary from PrevSalTab
 select *,lag(salary,1,0) over(order by employeeId) PreviousEmpSal from Employees
 
 --13. Level 2 – LAG with PARTITION BY
---Example 5: Previous Salary Within Each Department
 select *,lag(salary,1,0) over(partition by departmentid order by employeeId) PreviousEmpSal from Employees
 
 --14. LEAD with PARTITION BY
---Example 6: Next Salary Within Each Department
 select *,lead(salary) over(partition by departmentid order by employeeId) NextEmpSal from Employees;
 
 --15. Moderate – Monthly Sales Comparison
