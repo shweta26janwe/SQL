@@ -84,7 +84,7 @@ select *,lag(salary,1,0) over(order by employeeId) PreviousEmpSal from Employees
 
 --13. Level 2 – LAG with PARTITION BY
 select *,lag(salary,1,0) over(partition by departmentid order by employeeId) PreviousEmpSal from Employees
-
+select * from MonthlySales
 --14. LEAD with PARTITION BY
 select *,lead(salary) over(partition by departmentid order by employeeId) NextEmpSal from Employees;
 
