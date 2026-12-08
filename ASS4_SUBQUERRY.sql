@@ -190,7 +190,7 @@ where emp_sal <
 --•	Use a correlated subquery for department AVG.
 --•	Calculate ANNUAL_SALARY = EMP_SAL * 12.
 --•	Use LIKE, IN, BETWEEN, IS NOT NULL, subquery and ORDER BY.
---•	No JOIN, CTE, CASE or Window Functions.
+
 select emp_dept,avg(emp_Sal) from empd group by emp_dept
 select top 5 * from empd
 
