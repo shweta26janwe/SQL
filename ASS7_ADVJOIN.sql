@@ -343,36 +343,6 @@ on e1.emp_salary between s1.MIN_SALARY and s1.MAX_SALARY
 where e1.emp_salary >= 4500 OR e1.emp_salary is NULL 
 order by dept_name, emp_salary
 
---PART D – CONCEPT COVERAGE
---•	Two-table joins: Employee ↔ Department.
---•	Three-table joins: Employee ↔ Department ↔ Salary Grade.
---•	SELF JOIN: Employee ↔ Manager within the same table.
---•	CROSS JOIN: Every possible Employee × Department combination.
---•	EQUI JOIN: Equal DEPT_ID relationship.
---•	NON-EQUI JOIN: Salary matched to MIN_SALARY and MAX_SALARY range.
---•	Previous concepts: WHERE, IN, IS NULL, TOP, ORDER BY, Aggregates, GROUP BY and HAVING.
---Interview Expectations
---•	Explain INNER, LEFT, RIGHT and FULL OUTER JOIN with business examples.
---•	Write SELF JOIN for employee-manager hierarchy.
---•	Explain Cartesian product and CROSS JOIN use case.
---•	Differentiate EQUI JOIN and NON-EQUI JOIN.
---•	Join two and three tables confidently.
---•	Combine JOINs with WHERE, IS NULL, IN, TOP, ORDER BY and aggregation.
---•	Explain ON vs WHERE behavior in OUTER JOIN scenarios.
---Submission Checklist
---•	☐ 10 theory questions answered.
---•	☐ 30 practical scenarios completed.
---•	☐ All 3 tables created successfully.
---•	☐ Two-table joins completed.
---•	☐ Three-table joins completed.
---•	☐ SELF JOIN scenarios completed.
---•	☐ CROSS JOIN scenarios completed.
---•	☐ EQUI and NON-EQUI JOIN scenarios completed.
---•	☐ Final dashboard challenge completed.
---Business Requirement → Identify Relationship → Choose JOIN → Filter → Aggregate → Validate → Explain
-
-
-
 --Assignment (Notes)
 --Salary Range to Band Mapping
 CREATE TABLE Employee1 (
