@@ -266,6 +266,17 @@ GROUP BY EMP_DEPT HAVING COUNT(*) >=4 AND SUM(EMP_SAL) > 25000 AND AVG(EMP_SAL) 
 
 /*Q15. FINAL CHALLENGE – Department Performance Report
 Create a department-level performance report using one SELECT statement.
+•	Salary is NOT NULL.
+•	City is PUNE, MUMBAI, KOTA or NAGPUR.
+•	Name starts with R or S.
+•	Salary is between 3500 and 7000.
+•	Group by EMP_DEPT.
+•	Calculate COUNT, SUM, AVG, MIN and MAX salary.
+•	Keep departments with at least 2 qualifying employees.
+•	Keep departments with TOTAL_SALARY > 9000.
+•	Calculate ANNUAL_TOTAL_SALARY = SUM(EMP_SAL) * 12.
+•	Sort by TOTAL_SALARY DESC and AVG_SALARY DESC.
+•	Use WHERE, LIKE, IN, BETWEEN, IS NOT NULL, GROUP BY, aggregates, HAVING and ORDER BY.
 */
 SELECT EMP_DEPT ,COUNT(*) [TOTAL EMP],SUM(EMP_SAL) [TOTAL SAL],AVG(EMP_SAL) AS [AVG SAL], MIN(EMP_SAL) AS [MIN SAL],MAX(EMP_SAL) [MAX SAL] ,
 ANNUAL_TOTAL_SALARY = SUM(EMP_SAL) * 12 FROM EMPD 
