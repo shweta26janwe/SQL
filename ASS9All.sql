@@ -112,21 +112,7 @@ SELECT * FROM BANK_ACCOUNT;
 SELECT * FROM BANK_TRANSACTION;
 SELECT * FROM BANK_LOAN;
  
---PART B – 5 IMPORTANT INTERVIEW THEORY QUESTIONS
---Q1. EOMONTH in Banking
---Explain how EOMONTH() can be used for month-end statements, 
---month-end transaction reporting and loan maturity reporting. 
---Explain the optional month offset.
-EMONTH() is used to get that last date of that particualar date month,
---Q2. FORMAT vs CAST vs CONVERT
---Explain the difference between FORMAT(), CAST() and CONVERT() 
---and give one banking reporting example for each.
-
---Q3. CONVERT Style Codes
---Explain why style codes are useful with CONVERT() when producing standard date strings such as YYYY-MM-DD.
-
---Explain how Customer, Account and Transaction tables can be joined and then analyzed using EOMONTH(), DATEDIFF(), DATEADD(), YEAR() and MONTH().
- 
+-
 --PART C – 30 SQL BUSINESS SCENARIO QUESTIONS
 --Q6. Current System Timestamp
 --Display the current system date/time using GETDATE(), SYSDATETIME() and 
