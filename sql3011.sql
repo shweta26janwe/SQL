@@ -13,6 +13,9 @@ having avg(emp_Sal) > 40000
 
 
 
+--Display employee name, salary, department 
+--name, and manager name using both tables.
+  
 --Find the second-highest distinct salary 
 --without using LIMIT or TOP.
 
