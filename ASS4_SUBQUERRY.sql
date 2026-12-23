@@ -7,7 +7,9 @@ select distinct * from EMPD;
 
 
 select *,distinct EMP_SAL from EMPD; --this is invalid
-
+select distinct EMP_SAL,emp_dept from EMPD;
+select distinct EMP_SAL,emp_dept from EMPD order by emp_Sal;
+select distinct EMP_SAL,emp_dept from EMPD order by emp_dept,emp_Sal;
 
 
 select top (5) * from empd;
